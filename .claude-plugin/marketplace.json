@@ -1,0 +1,18 @@
+{
+  "name": "snipara-plugins",
+  "owner": {
+    "name": "Starbox Group Gmbh",
+    "email": "hello@snipara.com"
+  },
+  "metadata": {
+    "description": "Snipara project context and Companion workflows."
+  },
+  "plugins": [
+    {
+      "name": "snipara",
+      "source": "./plugins/snipara",
+      "description": "Project context and local workflow continuity in one configurable plugin.",
+      "version": "2.3.0-profile.3e41e11ad061"
+    }
+  ]
+}

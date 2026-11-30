@@ -1,0 +1,284 @@
+{
+  "schemaVersion": 1,
+  "sourceCandidate": {
+    "baseCommit": "9b254e6f79684fc763c78a2a1b7bec00832f9c53",
+    "sourceFilesSha256": "e57f652a67da76e3906f860bb70ada22c6eb77437381f0d0dee2ea0dde7af223",
+    "committedAtPreparation": true
+  },
+  "evidenceBoundary": "This inventory binds delivered bytes; separate exact qualification and pilot records control publication. No historical receipt is reused as current proof.",
+  "nativeVersion": "2.3.0-profile.3e41e11ad061",
+  "claudeDirectoryVersion": "2.2.4",
+  "native": [
+    {
+      "path": ".claude-plugin/plugin.json",
+      "bytes": 714,
+      "sha256": "0ac1ebc62e9ef5fe6d871d5a0b075295767ac0a071bc1042642eb9a976ea9979",
+      "mode": "100644"
+    },
+    {
+      "path": ".codex-plugin/plugin.json",
+      "bytes": 6854,
+      "sha256": "e32d753d8c8acc771560efd4bce40f5175f5317a899200a8e00372d22ec57f2c",
+      "mode": "100644"
+    },
+    {
+      "path": ".mcp.json",
+      "bytes": 23,
+      "sha256": "d8e397af03b5b032f21d0aa967086f0c78b33c87b76f2e9898ae0a144df7de02",
+      "mode": "100644"
+    },
+    {
+      "path": "DISTRIBUTION.md",
+      "bytes": 4315,
+      "sha256": "5c575d68339ace8d58a6e31d7a580bf5179f0567fd8fe91d2233454b8c527b2d",
+      "mode": "100644"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 1075,
+      "sha256": "0b24a484587d05c534b2dd60a2ce3380e90f778f55e83d3a5eadd6278dd32df7",
+      "mode": "100644"
+    },
+    {
+      "path": "NOTICE",
+      "bytes": 304,
+      "sha256": "7efe043e38dc04522ff02693a1a1cf616d673da5824455113326b26ee537038f",
+      "mode": "100644"
+    },
+    {
+      "path": "README.md",
+      "bytes": 9162,
+      "sha256": "e78c9396e662881094ff5798afe44fc8dced0beb1e351e0fe120224b02f49279",
+      "mode": "100644"
+    },
+    {
+      "path": "VERIFICATION.md",
+      "bytes": 22139,
+      "sha256": "f06b0b9094fdad4770a44c44efb96dce0835c94553b2be3501547d9441680531",
+      "mode": "100644"
+    },
+    {
+      "path": "assets/icon.png",
+      "bytes": 27177,
+      "sha256": "04f1d29fe81ba8216cf19967da1f803dc239005dc56f18d96aa26a40fede3aa3",
+      "mode": "100644"
+    },
+    {
+      "path": "catalog/claude-directory/README.md",
+      "bytes": 3451,
+      "sha256": "7a2f9e1b3f0b06f3dc42df2bdf1eb37fc737587e4f5df0dded858b1ca0d97570",
+      "mode": "100644"
+    },
+    {
+      "path": "catalog/claude-directory/connect/SKILL.md",
+      "bytes": 2251,
+      "sha256": "2077cae03ef9f123884ce12490e49932d5e3c811d4d2dc49b177794ed3f65ace",
+      "mode": "100644"
+    },
+    {
+      "path": "catalog/claude-directory/snipara/SKILL.md",
+      "bytes": 4240,
+      "sha256": "c0942ba701a08118ffae29b633423458df0f51ef01b74c6116bc2d91e08ab863",
+      "mode": "100644"
+    },
+    {
+      "path": "catalog/companion/SKILL.md",
+      "bytes": 5474,
+      "sha256": "f6a4c6b005518ac28d138d0e584f47292bd0079dc4f40def652797ec860171aa",
+      "mode": "100644"
+    },
+    {
+      "path": "catalog/directory/connect/SKILL.md",
+      "bytes": 2305,
+      "sha256": "42563ea03fc581627e5ee3afbee6eaca23092bf12e540b74c5bfba8e5ebc508a",
+      "mode": "100644"
+    },
+    {
+      "path": "catalog/settings/SKILL.md",
+      "bytes": 7349,
+      "sha256": "0a59642967afa3c14f6f4c4bd8597a23c3c716af78a389a90a218041307933b2",
+      "mode": "100644"
+    },
+    {
+      "path": "catalog/snipara/SKILL.md",
+      "bytes": 4855,
+      "sha256": "02dd18f5ba7d069d22ba9ed5eccf3ccf15419b9da1d069dcb6821ea9da861433",
+      "mode": "100644"
+    },
+    {
+      "path": "config.json",
+      "bytes": 133,
+      "sha256": "3703ca3e77728a264d78496461f8525f3b4f00e82fff62c8f9b967152c715fb4",
+      "mode": "100644"
+    },
+    {
+      "path": "lib/build.mjs",
+      "bytes": 11151,
+      "sha256": "04846ab89fb1531926c5c90599782b06109f27b1fb2d46cb1dc090864f3cf5a5",
+      "mode": "100644"
+    },
+    {
+      "path": "lib/config.mjs",
+      "bytes": 3570,
+      "sha256": "71f42c1eced196d3c8008c8c52713d250ed48f86d705a9b40066bfe29c489e2e",
+      "mode": "100644"
+    },
+    {
+      "path": "lib/distribution.mjs",
+      "bytes": 31927,
+      "sha256": "dc25cbb8b91c4a88a42c52f527e70becc079df4dd5fa0d849d8c3d27fea28680",
+      "mode": "100644"
+    },
+    {
+      "path": "lib/native-auth.mjs",
+      "bytes": 4644,
+      "sha256": "d1947678ab995c11f11a81b68b7cc9c1bdaed502592a4442596ba81fd76c0312",
+      "mode": "100644"
+    },
+    {
+      "path": "lib/native-broker.mjs",
+      "bytes": 16844,
+      "sha256": "759e526831b326e2456107ad3f4b79c8af9f5fec3b7ed3f6ef91966485f92990",
+      "mode": "100644"
+    },
+    {
+      "path": "lib/native-credentials.mjs",
+      "bytes": 5458,
+      "sha256": "86f273c1ab5c36acfc45c07f2993588d31713b435231277de6572662f651fee0",
+      "mode": "100644"
+    },
+    {
+      "path": "lib/native-setup.mjs",
+      "bytes": 5248,
+      "sha256": "e6add947d5cd5dd5261494c60bbfaa476caf2c01371ebf82b68afa79aed23c5e",
+      "mode": "100644"
+    },
+    {
+      "path": "lib/runtime.mjs",
+      "bytes": 17548,
+      "sha256": "70d9e31ec12478db4ccbce015ccd2a42973db950ad89086e3f745036d1b595b2",
+      "mode": "100644"
+    },
+    {
+      "path": "lib/source-binding.mjs",
+      "bytes": 9821,
+      "sha256": "2462f8b9c163d816a02e2e9af359e4df1485175c193606715ae464e23217a1a2",
+      "mode": "100644"
+    },
+    {
+      "path": "listing.json",
+      "bytes": 2547,
+      "sha256": "2ff730a415f605cf2844aa2fb55fa605bb4cb276b8f0537d904648c5310f2ebc",
+      "mode": "100644"
+    },
+    {
+      "path": "mcp.json",
+      "bytes": 95,
+      "sha256": "1788697eb2d3aa1caa8da59a62331a92529e24885f0e7151418f915000fbf7fd",
+      "mode": "100644"
+    },
+    {
+      "path": "plugin.json",
+      "bytes": 6973,
+      "sha256": "7ac3e6020f957e0e5e91fe7c29b038a641d9fad89d9a4c562bdb5745a458d08d",
+      "mode": "100644"
+    },
+    {
+      "path": "review-cases.json",
+      "bytes": 3621,
+      "sha256": "acae402c85f5429d53f70fffde4117d6598394380036abf3c86e50b739f58e04",
+      "mode": "100644"
+    },
+    {
+      "path": "scripts/native-mcp.mjs",
+      "bytes": 2255,
+      "sha256": "33380ccf7c833583bb5c180c778622a43dec5d0a469c9fb780576e6b64d88390",
+      "mode": "100644"
+    },
+    {
+      "path": "scripts/snipara.mjs",
+      "bytes": 7502,
+      "sha256": "192996982709ea100c8aa04f66b8ade5cb413e50323e882bf7a78375e48e55f3",
+      "mode": "100644"
+    },
+    {
+      "path": "skills/companion/SKILL.md",
+      "bytes": 5474,
+      "sha256": "f6a4c6b005518ac28d138d0e584f47292bd0079dc4f40def652797ec860171aa",
+      "mode": "100644"
+    },
+    {
+      "path": "skills/settings/SKILL.md",
+      "bytes": 7349,
+      "sha256": "0a59642967afa3c14f6f4c4bd8597a23c3c716af78a389a90a218041307933b2",
+      "mode": "100644"
+    },
+    {
+      "path": "skills/snipara/SKILL.md",
+      "bytes": 4855,
+      "sha256": "02dd18f5ba7d069d22ba9ed5eccf3ccf15419b9da1d069dcb6821ea9da861433",
+      "mode": "100644"
+    }
+  ],
+  "claudeDirectory": [
+    {
+      "path": ".claude-plugin/plugin.json",
+      "bytes": 729,
+      "sha256": "1c669123a607b238f6241f8347055f2eafaecd0002b7f9ec3e79af90e9e6dd62",
+      "mode": "100644"
+    },
+    {
+      "path": ".mcp.json",
+      "bytes": 121,
+      "sha256": "7a5df1a3a11277139d7f4c92e902dd14b2784c769bc5545cee47c601371c1543",
+      "mode": "100644"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 1075,
+      "sha256": "0b24a484587d05c534b2dd60a2ce3380e90f778f55e83d3a5eadd6278dd32df7",
+      "mode": "100644"
+    },
+    {
+      "path": "NOTICE",
+      "bytes": 304,
+      "sha256": "7efe043e38dc04522ff02693a1a1cf616d673da5824455113326b26ee537038f",
+      "mode": "100644"
+    },
+    {
+      "path": "README.md",
+      "bytes": 3451,
+      "sha256": "7a2f9e1b3f0b06f3dc42df2bdf1eb37fc737587e4f5df0dded858b1ca0d97570",
+      "mode": "100644"
+    },
+    {
+      "path": "assets/icon.png",
+      "bytes": 27177,
+      "sha256": "04f1d29fe81ba8216cf19967da1f803dc239005dc56f18d96aa26a40fede3aa3",
+      "mode": "100644"
+    },
+    {
+      "path": "skills/connect/SKILL.md",
+      "bytes": 2251,
+      "sha256": "2077cae03ef9f123884ce12490e49932d5e3c811d4d2dc49b177794ed3f65ace",
+      "mode": "100644"
+    },
+    {
+      "path": "skills/snipara/SKILL.md",
+      "bytes": 4240,
+      "sha256": "c0942ba701a08118ffae29b633423458df0f51ef01b74c6116bc2d91e08ab863",
+      "mode": "100644"
+    }
+  ],
+  "archives": {
+    "native": {
+      "archiveSha256": "fc6fb1e8d39e0784defe8d1c9a237c024ff4d8a3627ef6b56f412b82f6ee25c5",
+      "archiveBytes": 110991
+    },
+    "claude-directory": {
+      "archiveSha256": "b4e2538899221381451ee243b273f8f765fb834a12b584c156949cd3be14b864",
+      "archiveBytes": 32427
+    }
+  },
+  "sourcePublicationDoesNotEstablishPortalApproval": true
+}
